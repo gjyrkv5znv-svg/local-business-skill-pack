@@ -1,0 +1,17 @@
+SAMPLE MISSED-CALL SCENARIO 1: PLUMBER (fictional)
+
+Business: Metro Pipe & Drain
+Trade: Plumber
+Caller: Sam (first name known from caller ID)
+When: Saturday, 6:40 PM, after office hours
+Call log note: "Rang twice, hung up. Voicemail: kitchen sink backing up, water coming up."
+Urgent?: Possibly (backup / overflow)
+
+What to demo:
+1. Instant text-back: acknowledge the missed call, name the business, ask one easy question.
+2. Same-day follow-up if no reply.
+3. Next-day close-the-loop, then stop.
+4. Urgent variant: point them to the office number for an active leak (use [office number] placeholder).
+
+Use with: skills/02-missed-call-textback.md, or the Missed-call tab in demo/index.html.
+All names and details are fictional. One-to-one reply to someone who called, not bulk texting.

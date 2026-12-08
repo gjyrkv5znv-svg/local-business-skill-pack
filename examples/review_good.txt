@@ -1,0 +1,12 @@
+SAMPLE REVIEW: GOOD (fictional)
+
+Business: Metro Pipe & Drain (plumber)
+Reviewer: Dana R.
+Star rating: 5 stars
+
+Review text:
+Called Metro Pipe & Drain on a Sunday morning for a burst pipe under the kitchen sink. Marco was here within the hour, fixed it fast, and cleaned up after himself. Fair price. Highly recommend.
+
+---
+Use with: skills/01-review-replies.md, or paste into demo/index.html (Review replies tab).
+All names and details are fictional.

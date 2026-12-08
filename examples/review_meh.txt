@@ -1,0 +1,12 @@
+SAMPLE REVIEW: MEH / NEUTRAL (fictional)
+
+Business: Willow & Comb Salon
+Reviewer: Chris
+Star rating: 3 stars
+
+Review text:
+The haircut was fine and the stylist was nice, but we waited 25 minutes past the appointment time. Would try them again if booking ran on time.
+
+---
+Use with: skills/01-review-replies.md, or paste into demo/index.html (Review replies tab).
+All names and details are fictional.

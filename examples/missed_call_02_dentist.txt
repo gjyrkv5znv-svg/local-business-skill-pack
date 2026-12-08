@@ -1,0 +1,17 @@
+SAMPLE MISSED-CALL SCENARIO 2: DENTIST (fictional)
+
+Business: Brightleaf Family Dental
+Trade: Dentist
+Caller: Unknown (number not saved)
+When: Tuesday, 12:15 PM, during lunch break
+Call log note: "Missed call, no voicemail."
+Urgent?: Unknown
+
+What to demo:
+1. Instant text-back: identify the business, offer help booking or changing an appointment.
+2. Same-day follow-up: ask which day or time works.
+3. Next-day close-the-loop, then stop.
+Reminder: no medical advice in a text; urgent problems go to the office or emergency care.
+
+Use with: skills/02-missed-call-textback.md, or the Missed-call tab in demo/index.html.
+All names and details are fictional. One-to-one reply to someone who called, not bulk texting.

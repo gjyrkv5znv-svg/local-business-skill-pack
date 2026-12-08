@@ -1,0 +1,12 @@
+SAMPLE REVIEW: ANGRY (fictional)
+
+Business: Brightleaf Family Dental
+Reviewer: Jordan
+Star rating: 1 star
+
+Review text:
+Waited two weeks for an appointment and the front desk was short with me when I called to check. Still not happy with how it was handled. Never going back!!
+
+---
+Use with: skills/01-review-replies.md, or paste into demo/index.html (Review replies tab).
+All names and details are fictional.
